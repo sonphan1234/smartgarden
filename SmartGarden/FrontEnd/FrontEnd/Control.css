@@ -1,0 +1,54 @@
+
+.LED2{
+    position: absolute;
+    margin-left: 140px;
+}
+
+.pump_container {
+    
+    margin-left: 160px;
+}
+
+.pump {
+    width: 200px;
+    margin:50px 0px 0px 300px  ;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+    height: 200px;
+    border: 3px solid orange;
+    border-radius: 15px;
+    position: relative; 
+}
+.pump_icon {
+ color: #7a7aff;
+ font-size: 48px;
+}
+.sr_sw2{
+    margin:0px 0px 0px 357px  ;
+
+}
+
+.sr_led, .sr_led1, .sr_led2{
+    width: 180px;
+    height: 200px;
+    border: 3px solid orange;
+    border-radius: 15px;
+    position: relative; 
+    /* margin-left: 50px; */
+    margin-top: 50px;
+    box-shadow: 5px 5px 15px #333;
+}
+
+.sr_led > img, .sr_led1 > img, .sr_led2 > img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.sr_sw, .sr_sw1{
+    margin-left: 60px;
+}
